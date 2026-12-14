@@ -1,0 +1,11 @@
+{
+  "phone": "",
+  "equipment": [
+    {
+      "id": "DEMO-BAL-016",
+      "number": "16",
+      "unit": "Loja demonstrativa",
+      "sector": "Açougue"
+    }
+  ]
+}
